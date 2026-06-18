@@ -25,7 +25,7 @@ pip install -r requirements.txt
 python train.py
 ```
 
-3. Run the Streamlit app:
+3.Run the Streamlit app :
 
 ```bash
 streamlit run app.py
