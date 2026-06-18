@@ -1,4 +1,4 @@
-# Customer Segmentation
+# Customer  Segmentation
 
 This project builds a customer segmentation prototype using K-Means clustering and a Streamlit inference app.
 
@@ -9,7 +9,7 @@ This project builds a customer segmentation prototype using K-Means clustering a
 - `train.py` — reproducible training pipeline for the segmentation model
 - `app.py` — Streamlit app for customer segment prediction
 - `customer_segmentation_model.pkl` — trained K-Means model artifact
-- `scaler.pkl` — trained StandardScaler artifact
+- `scaler.pkl` — trained StandardScaler artifacts
 
 ## Quick start
 
