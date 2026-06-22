@@ -64,6 +64,7 @@ input_values = [
 
 st.subheader('Input features')
 st.write({name: value for name, value in zip(FEATURE_NAMES, input_values)})
+# streamlit
 
 if st.button('Predict customer segment'):
     try:
